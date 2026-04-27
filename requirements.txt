@@ -1,0 +1,15 @@
+torch
+torchvision
+adversarial-robustness-toolbox
+mlflow
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+great-expectations
+feast
+pytest
+pre-commit
+pyyaml
+python-dotenv
